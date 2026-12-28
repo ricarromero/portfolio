@@ -40,13 +40,6 @@ export const technologies: Technology[] = [
 
   // AUTOMATIZACIÓN E INTEGRACIÓN
   {
-    name: "n8n",
-    category: "Automatización e Integración",
-    iconName: "Workflow",
-    color: "group-hover:text-rose-500",
-    glowClass: "rgba(244, 63, 94, 0.15)"
-  },
-  {
     name: "APIs",
     category: "Automatización e Integración",
     iconName: "Globe",

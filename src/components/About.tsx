@@ -24,7 +24,7 @@ export default function About() {
     {
       icon: Cpu,
       title: "AUTOMATIZACIÓN E INTEGRACIÓN",
-      desc: "Diseño de flujos automatizados e integración de herramientas mediante APIs, servicios externos y plataformas como n8n.",
+      desc: "Diseño de flujos automatizados e integración de herramientas mediante APIs y servicios externos.",
       color: "from-violet-500/20 to-purple-500/20 text-violet-500 dark:text-violet-400",
       gridSpan: "md:col-span-1"
     }

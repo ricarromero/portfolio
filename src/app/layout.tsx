@@ -17,10 +17,9 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Ricardo Romero | Sistemas, Datos y Automatización",
-  description: "Portfolio de Ricardo Romero, estudiante avanzado de Ciencias de la Computación en la UNSJ. Proyectos de sistemas, datos, automatización y desarrollo de soluciones tecnológicas.",
+  description: "Portfolio de Ricardo Romero, estudiante avanzado de Sistemas de Información en la UNSJ. Proyectos de sistemas, datos, automatización y desarrollo de soluciones tecnológicas.",
   keywords: [
     "Ricardo Romero",
-    "Ciencias de la Computación",
     "UNSJ",
     "Sistemas de Información",
     "SQL",
@@ -35,7 +34,7 @@ export const metadata: Metadata = {
   creator: "Ricardo Romero",
   openGraph: {
     title: "Ricardo Romero | Sistemas, Datos y Automatización",
-    description: "Portfolio de Ricardo Romero, estudiante avanzado de Ciencias de la Computación en la UNSJ. Proyectos de sistemas, datos, automatización y soluciones tecnológicas.",
+    description: "Portfolio de Ricardo Romero, estudiante avanzado de Sistemas de Información en la UNSJ. Proyectos de sistemas, datos, automatización y soluciones tecnológicas.",
     url: "https://github.com/ricarromero",
     siteName: "Ricardo Romero Portfolio",
     locale: "es_AR",
@@ -44,7 +43,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Ricardo Romero | Sistemas, Datos y Automatización",
-    description: "Estudiante avanzado de Ciencias de la Computación en la UNSJ. Sistemas, datos y automatización de procesos.",
+    description: "Estudiante avanzado de Sistemas de Información en la UNSJ. Sistemas, datos y automatización de procesos.",
   },
 };
 

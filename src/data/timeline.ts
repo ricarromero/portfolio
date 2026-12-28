@@ -46,7 +46,7 @@ export const timelineExperience: TimelineItem[] = [
 export const timelineEducation: TimelineItem[] = [
   {
     id: "unsj-degree",
-    title: "Licenciatura en Ciencias de la Computación (4.º Año)",
+    title: "Licenciatura en Sistemas de Información (4.º Año)",
     subtitle: "Universidad Nacional de San Juan (UNSJ)",
     description: "Formación universitaria en programación, estructuras de datos, bases de datos, ingeniería de software, sistemas y fundamentos de computación.",
     date: "2023 - Presente",

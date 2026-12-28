@@ -2,7 +2,7 @@
 
 Este es el repositorio de mi portfolio web personal. Ha sido diseñado con una estética moderna e interactiva inspirada en plataformas SaaS premium y dashboards de tecnología futuristas, y optimizado específicamente para lograr el máximo rendimiento y fluidez.
 
-Como **estudiante de Ciencias de la Computación** y **Junior Software Developer**, mi enfoque principal es diseñar y construir sistemas reales, robustos y eficientes que resuelvan problemas y automaticen procesos de negocios.
+Como **estudiante de Sistemas de Información** y **Junior Software Developer**, mi enfoque principal es diseñar y construir sistemas reales, robustos y eficientes que resuelvan problemas y automaticen procesos de negocios.
 
 ---
 
@@ -102,4 +102,4 @@ El proyecto está listo para ser desplegado de forma rápida en plataformas en l
 * **Ubicación:** San Juan, Argentina.
 * **Email:** ricardooromero15@gmail.com
 * **GitHub:** [@ricarromero](https://github.com/ricarromero)
-* **Estudio:** Licenciatura en Ciencias de la Computación — Universidad Nacional de San Juan (UNSJ).
+* **Estudio:** Licenciatura en Sistemas de Información — Universidad Nacional de San Juan (UNSJ).

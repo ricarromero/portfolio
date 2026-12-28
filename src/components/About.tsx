@@ -87,7 +87,7 @@ export default function About() {
               </div>
 
               <p className="text-sm md:text-base text-foreground/80 leading-relaxed font-medium">
-                Soy estudiante avanzado de la Licenciatura en Ciencias de la Computación en la Universidad Nacional de San Juan.
+                Soy estudiante avanzado de la Licenciatura en Sistemas de Información en la Universidad Nacional de San Juan.
               </p>
 
               <p className="text-sm md:text-base text-foreground/75 leading-relaxed font-medium">

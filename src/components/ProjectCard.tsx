@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ExternalLink, ArrowRight, ShieldAlert, FileSearch, QrCode, MessageSquare, ClipboardList, Trophy } from "lucide-react";
+import { ExternalLink, ArrowRight, ShieldAlert, FileSearch, QrCode, ClipboardList, Trophy } from "lucide-react";
 import { Project } from "../data/projects";
 import { GithubIcon } from "./BrandIcons";
 
@@ -14,7 +14,6 @@ interface ProjectCardProps {
 const projectIconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   "liga-universitaria": Trophy,
   "order-management-system": ClipboardList,
-  "whatsapp-appointment-bot": MessageSquare,
   "minesafe-tracker": ShieldAlert,
   "qr-ingress-control": QrCode,
   "smart-pdf-compressor": FileSearch,

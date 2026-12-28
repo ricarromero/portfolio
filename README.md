@@ -33,7 +33,6 @@ El sitio cuenta con las siguientes microinteracciones y secciones diseñadas a m
    * **MineSafe Tracker:** Sistema industrial de HSE y seguridad operacional minera.
    * **Legal PDF Compressor & OCR:** Compresor y extractor de texto local de documentos judiciales.
    * **Control de Asistencia QR:** Credenciales QR autorotativas dinámicas y panel de guardias.
-   * **Turnos con Chatbot de WhatsApp:** Flujo conversacional automatizado B2B con Cloud API.
    * **Gestión de Pedidos:** Kanban interno interactivo con sincronización Firebase.
    * *Cada proyecto se puede filtrar por categoría y abre un modal ultra detallado accesible con el problema resuelto, solución propuesta y características técnicas.*
 8. **Cómo Trabajo ("Mi Enfoque"):** Un timeline vertical interactivo y ordenado en zig-zag que ilustra las 6 fases de mi flujo de trabajo como programador (desde el entendimiento de la necesidad real del cliente hasta la documentación técnica).

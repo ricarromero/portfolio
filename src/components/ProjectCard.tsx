@@ -15,7 +15,7 @@ const projectIconMap: Record<string, React.ComponentType<{ className?: string }>
   "liga-universitaria": Trophy,
   "order-management-system": ClipboardList,
   "whatsapp-appointment-bot": MessageSquare,
-  "incident-safe-tracker": ShieldAlert,
+  "minesafe-tracker": ShieldAlert,
   "qr-ingress-control": QrCode,
   "smart-pdf-compressor": FileSearch,
 };
@@ -119,21 +119,17 @@ export default function ProjectCard({ project, onOpenDetails }: ProjectCardProps
             >
               <GithubIcon className="w-4 h-4" />
             </a>
-            <a
-              href={project.demoUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-8 h-8 rounded-lg flex items-center justify-center bg-card-bg border border-card-border hover:border-primary-500/40 text-foreground/80 hover:text-primary-500 transition-all cursor-pointer"
-              title="Ver Demo en Vivo"
-              onClick={(e) => {
-                if (project.demoUrl === "#" || project.demoUrl === "placeholder") {
-                  e.preventDefault();
-                  alert(`La demo en vivo de ${project.name} se encuentra en etapa interna de pruebas.`);
-                }
-              }}
-            >
-              <ExternalLink className="w-4 h-4" />
-            </a>
+            {project.demoUrl && (
+              <a
+                href={project.demoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-8 h-8 rounded-lg flex items-center justify-center bg-card-bg border border-card-border hover:border-primary-500/40 text-foreground/80 hover:text-primary-500 transition-all cursor-pointer"
+                title="Ver Demo en Vivo"
+              >
+                <ExternalLink className="w-4 h-4" />
+              </a>
+            )}
           </div>
         </div>
       </div>

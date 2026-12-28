@@ -1,14 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Database, Layers, Settings, Globe, Cpu, Terminal, Sparkles, FileText, BarChart3 } from "lucide-react";
+import { Database, Layers, Settings, Globe, Terminal, Sparkles, FileText, BarChart3 } from "lucide-react";
 
 const learningTopics = [
   { text: "SQL y modelado de bases de datos", icon: Database, color: "text-blue-500 bg-blue-500/10" },
   { text: "Sistemas de información", icon: Layers, color: "text-indigo-500 bg-indigo-500/10" },
   { text: "Automatización de procesos", icon: Settings, color: "text-violet-500 bg-violet-500/10" },
   { text: "Integración de APIs", icon: Globe, color: "text-emerald-500 bg-emerald-500/10" },
-  { text: "n8n", icon: Cpu, color: "text-rose-500 bg-rose-500/10" },
   { text: "Python aplicado a soluciones", icon: Terminal, color: "text-yellow-500 bg-yellow-500/10" },
   { text: "Herramientas de IA generativa", icon: Sparkles, color: "text-teal-500 bg-teal-500/10" },
   { text: "Diseño y documentación de sistemas", icon: FileText, color: "text-cyan-500 bg-cyan-500/10" },

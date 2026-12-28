@@ -178,21 +178,17 @@ export default function ProjectModal({ project, isOpen, onClose }: ProjectModalP
                   Ver Repositorio
                 </a>
                 
-                <a
-                  href={project.demoUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-primary-600 to-accent-600 hover:from-primary-500 hover:to-accent-500 text-white font-bold text-xs transition-all cursor-pointer shadow-md shadow-primary-500/10"
-                  onClick={(e) => {
-                    if (project.demoUrl === "#" || project.demoUrl === "placeholder") {
-                      e.preventDefault();
-                      alert(`La demo en vivo de ${project.name} se encuentra en etapa interna de pruebas.`);
-                    }
-                  }}
-                >
-                  <ExternalLink className="w-4 h-4" />
-                  Ver Demo en Vivo
-                </a>
+                {project.demoUrl && (
+                  <a
+                    href={project.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-primary-600 to-accent-600 hover:from-primary-500 hover:to-accent-500 text-white font-bold text-xs transition-all cursor-pointer shadow-md shadow-primary-500/10"
+                  >
+                    <ExternalLink className="w-4 h-4" />
+                    Ver Demo en Vivo
+                  </a>
+                )}
               </div>
             </div>
           </motion.div>

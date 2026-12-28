@@ -26,7 +26,6 @@ export const metadata: Metadata = {
     "SQL",
     "Bases de datos",
     "Automatización",
-    "n8n",
     "APIs",
     "Python",
     "Desarrollo de software",

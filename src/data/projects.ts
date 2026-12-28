@@ -74,32 +74,6 @@ export const projects: Project[] = [
     }
   },
   {
-    id: "whatsapp-appointment-bot",
-    name: "Turnos con WhatsApp",
-    description: "Automatización de la gestión de turnos mediante WhatsApp. Sistema pensado para reducir la gestión manual de reservas, integrando un flujo conversacional con calendario y un panel privado de administración.",
-    longDescription: "Sistema de automatización de procesos para agendamiento de turnos. Combina un bot con un flujo conversacional fijo, preparado para WhatsApp Cloud API, y un panel privado donde se administran los turnos y la disponibilidad.",
-    problem: "Alto volumen de consultas repetitivas por WhatsApp, interrupciones en la labor diaria y riesgo de superponer turnos al coordinarlos a mano.",
-    solution: "Un bot basado en una máquina de estados que muestra los horarios disponibles, registra el turno elegido y evita reservas duplicadas.",
-    features: [
-      "Flujo conversacional guiado para reservar turnos.",
-      "Webhook preparado para WhatsApp Cloud API y simulador de conversación para pruebas.",
-      "Gestión de disponibilidad, bloqueos y feriados, con prevención de doble reserva.",
-      "Panel de administración privado para visualizar y gestionar el calendario de turnos."
-    ],
-    stack: ["Next.js", "React", "TypeScript", "WhatsApp API", "Supabase", "APIs"],
-    enfoque: "Automatización de procesos e integración de APIs.",
-    category: "Automatización",
-    status: "MVP Listo",
-    repoUrl: "https://github.com/ricarromero/chatbot-turnos-whatsapp-case-study",
-    demoUrl: "https://bot-estudio-juridico.vercel.app/",
-    colorTheme: {
-      primary: "from-violet-500 to-purple-600",
-      glow: "rgba(139, 92, 246, 0.15)",
-      border: "hover:border-violet-500/50 dark:hover:border-violet-400/40",
-      bgGrad: "dark:from-violet-950/20 dark:to-slate-950"
-    }
-  },
-  {
     id: "minesafe-tracker",
     name: "MineSafe Tracker",
     description: "Sistema orientado a centralizar el registro y seguimiento de incidentes en operaciones mineras, facilitando la organización de información, trazabilidad y consulta de datos.",

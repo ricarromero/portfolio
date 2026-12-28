@@ -7,7 +7,7 @@ import { Play, RotateCcw, FileCode, CheckCircle, Terminal } from "lucide-react";
 const codePython = `def obtener_perfil():
     return {
         "nombre": "Ricardo Romero",
-        "carrera": "Lic. Ciencias de la Computación",
+        "carrera": "Lic. Sistemas de Información",
         "año": "4.º Año - UNSJ",
         "enfoque": "Sistemas, datos y automatización",
         "objetivo": "Resolver problemas reales"
@@ -17,7 +17,7 @@ print(obtener_perfil())`;
 
 const codeJSON = `{
   "nombre": "Ricardo Romero",
-  "carrera": "Lic. Ciencias de la Computación",
+  "carrera": "Lic. Sistemas de Información",
   "año": "4.º Año - UNSJ",
   "enfoque": "Sistemas, datos y automatización",
   "objetivo": "Resolver problemas reales"

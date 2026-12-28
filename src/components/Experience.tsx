@@ -30,7 +30,7 @@ export default function Experience() {
           </h2>
           <div className="h-1 bg-gradient-to-r from-primary-500 to-accent-500 mt-4 rounded-full w-[60px]" />
           <p className="text-sm text-foreground/60 max-w-xl mt-4 leading-relaxed font-medium">
-            Formación universitaria en Ciencias de la Computación, prácticas docentes y pasantías técnicas enfocadas en tecnología aplicada.
+            Formación universitaria en Sistemas de Información, prácticas docentes y pasantías técnicas enfocadas en tecnología aplicada.
           </p>
         </div>
 

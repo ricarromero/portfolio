@@ -124,7 +124,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-xl md:text-2xl font-bold mb-5 text-primary-600 dark:text-primary-400 leading-snug"
           >
-            Estudiante avanzado de Ciencias de la Computación | Sistemas, Datos y Automatización
+            Estudiante avanzado de Sistemas de Información | Sistemas, Datos y Automatización
           </motion.h2>
 
           {/* Descripción */}
@@ -135,7 +135,7 @@ export default function Hero() {
             className="text-base text-foreground/75 max-w-xl mb-8 leading-relaxed font-medium space-y-3"
           >
             <p>
-              Estudiante avanzado de Ciencias de la Computación en la UNSJ, orientado al desarrollo de sistemas, gestión de información y automatización de procesos.
+              Estudiante avanzado de Sistemas de Información en la UNSJ, orientado al desarrollo de sistemas, gestión de información y automatización de procesos.
             </p>
             <p className="text-foreground/65 text-sm">
               Me interesa transformar necesidades reales de organizaciones en soluciones tecnológicas simples, útiles y escalables, combinando datos, software, APIs y herramientas de automatización.
